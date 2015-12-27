@@ -1,5 +1,3 @@
-## Welcome to the NUTFes Group Manager Wiki!
+## Welcome to the NUTFes Infomation Office Wiki!
 
-ここでは,Group-Managerに関わる情報やトラブルシューティングを記録します.  
-
-設定手順や, 問題に対する解決方法などを共有しましょう.  
+ここでは, 技大祭情報局に関わる情報を記録します. 
